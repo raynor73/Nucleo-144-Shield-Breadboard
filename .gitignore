@@ -1,0 +1,84 @@
+# -----------------------------
+# KiCad 9 Project .gitignore
+# -----------------------------
+
+fp-info-cache
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# KiCad automatic backups and autosaves
+*.kicad_prl          # Project local settings (per-user)
+*.kicad_sch-bak      # Schematic backups
+*.kicad_pcb-bak      # PCB backups
+*-backups/
+_autosave-*/
+autosave-*/
+
+# KiCad 3D cache
+3dshapes/__pycache__/
+*.3dshapes/*.step-bak
+*.3dshapes/*.wrl-bak
+
+# Gerbers, fabrication outputs, plots, exports
+*.gbr
+*.ger
+*.drl
+*.d356
+*.pos
+*.csv
+*.rpt
+*.bom
+*.net
+*.xml
+*.zip
+*.tar.gz
+plots/
+fabrication/
+outputs/
+export/
+
+# Simulation, SPICE, or Field Solver outputs
+*.raw
+*.log
+*.cir
+*.out
+*.sp
+
+# Symbol and footprint library tables (user-specific copies)
+sym-lib-table-bak
+fp-lib-table-bak
+
+# KiCad cache & rescue files (often regenerated)
+*-cache.lib
+*-rescue.kicad_sch
+*-rescue.lib
+
+# KiCad intermediate compilation files
+*.cmp
+*.kicad_pcb-bck
+*.kicad_sch-bck
+
+# Temporary project files
+*.tmp.kicad_sch
+*.tmp.kicad_pcb
+*.kicad_wks-bak
+*.kicad_dru-bak
+
+# -----------------------------
+# Keep the important project files:
+# -----------------------------
+#   *.kicad_pro       → Project
+#   *.kicad_sch       → Schematic
+#   *.kicad_pcb       → PCB layout
+#   sym-lib-table     → Global symbol libs (optional)
+#   fp-lib-table      → Global footprint libs (optional)
+#   *.pretty/         → Custom footprint libs
+#   *.3dshapes/       → Custom 3D models
+#   *.step / *.wrl    → If you use 3D models in repo
+# -----------------------------
